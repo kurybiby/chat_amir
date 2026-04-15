@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "203095476554",
+    "project_id": "chat-amir26",
+    "storage_bucket": "chat-amir26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:203095476554:android:b755189ac851196a0099b3",
+        "android_client_info": {
+          "package_name": "com.example.chat_amir_26"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8E878ML-DcZrQ5zB7vGEFTXW5Wdlb_-g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
